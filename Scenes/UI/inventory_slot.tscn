@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dqkw2gwiffg0d"]
+
+[ext_resource type="Texture2D" uid="uid://bdgnu6cq0dsxn" path="res://Assets/Atlases/inventory_slot.tres" id="1_brh76"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uup77"]
+atlas = ExtResource("1_brh76")
+
+[node name="InventorySlot" type="TextureRect" unique_id=1492357004]
+offset_right = 24.0
+offset_bottom = 24.0
+texture = SubResource("AtlasTexture_uup77")
