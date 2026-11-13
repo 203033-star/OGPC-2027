@@ -10,14 +10,14 @@ texture = ExtResource("1_s6m5x")
 texture_margin_left = 6.0
 texture_margin_top = 6.0
 texture_margin_right = 6.0
-texture_margin_bottom = 8.0
+texture_margin_bottom = 6.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uup77"]
 atlas = ExtResource("4_ic2qw")
 
 [node name="Inventory" type="PanelContainer" unique_id=1903142275]
-offset_right = 56.0
-offset_bottom = 34.0
+offset_right = 252.0
+offset_bottom = 84.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_o7qph")
 
 [node name="Container" type="GridContainer" parent="." unique_id=1053796854]
@@ -28,163 +28,124 @@ theme_override_constants/v_separation = 0
 columns = 10
 script = ExtResource("2_osrsm")
 inventory_slot = ExtResource("2_dt15g")
+rows = 3
 
 [node name="InventorySlot_0" type="TextureRect" parent="Container" unique_id=1492357004 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_1" type="TextureRect" parent="Container" unique_id=904774897 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_1" type="TextureRect" parent="Container" unique_id=1382967870 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_2" type="TextureRect" parent="Container" unique_id=991521199 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_2" type="TextureRect" parent="Container" unique_id=99890365 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_3" type="TextureRect" parent="Container" unique_id=273452277 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_3" type="TextureRect" parent="Container" unique_id=39225044 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_4" type="TextureRect" parent="Container" unique_id=953366577 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_4" type="TextureRect" parent="Container" unique_id=1478706043 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_5" type="TextureRect" parent="Container" unique_id=1315003040 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_5" type="TextureRect" parent="Container" unique_id=18287412 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_6" type="TextureRect" parent="Container" unique_id=35954353 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_6" type="TextureRect" parent="Container" unique_id=259858818 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_7" type="TextureRect" parent="Container" unique_id=1711592280 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_7" type="TextureRect" parent="Container" unique_id=967623694 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_8" type="TextureRect" parent="Container" unique_id=693501687 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_8" type="TextureRect" parent="Container" unique_id=1652804160 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_9" type="TextureRect" parent="Container" unique_id=296510583 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_9" type="TextureRect" parent="Container" unique_id=1642516589 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_10" type="TextureRect" parent="Container" unique_id=592272785 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_10" type="TextureRect" parent="Container" unique_id=2116663036 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_11" type="TextureRect" parent="Container" unique_id=1847477670 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_11" type="TextureRect" parent="Container" unique_id=6109700 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_12" type="TextureRect" parent="Container" unique_id=1540381095 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_12" type="TextureRect" parent="Container" unique_id=264513762 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_13" type="TextureRect" parent="Container" unique_id=700264656 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_13" type="TextureRect" parent="Container" unique_id=688389951 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_14" type="TextureRect" parent="Container" unique_id=754147621 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_14" type="TextureRect" parent="Container" unique_id=1229803651 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_15" type="TextureRect" parent="Container" unique_id=1271618012 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_15" type="TextureRect" parent="Container" unique_id=594982222 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_16" type="TextureRect" parent="Container" unique_id=656504602 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_16" type="TextureRect" parent="Container" unique_id=121330265 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_17" type="TextureRect" parent="Container" unique_id=347955869 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_17" type="TextureRect" parent="Container" unique_id=1930491209 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_18" type="TextureRect" parent="Container" unique_id=16304216 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_18" type="TextureRect" parent="Container" unique_id=1244033828 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_19" type="TextureRect" parent="Container" unique_id=992461361 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_19" type="TextureRect" parent="Container" unique_id=1593667533 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_20" type="TextureRect" parent="Container" unique_id=1364042621 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_20" type="TextureRect" parent="Container" unique_id=311272553 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_21" type="TextureRect" parent="Container" unique_id=1599265338 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_21" type="TextureRect" parent="Container" unique_id=409054519 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_22" type="TextureRect" parent="Container" unique_id=375159133 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_22" type="TextureRect" parent="Container" unique_id=1430922544 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_23" type="TextureRect" parent="Container" unique_id=749656114 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_23" type="TextureRect" parent="Container" unique_id=1673490821 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_24" type="TextureRect" parent="Container" unique_id=865479932 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_24" type="TextureRect" parent="Container" unique_id=1604789 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_25" type="TextureRect" parent="Container" unique_id=647082236 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_25" type="TextureRect" parent="Container" unique_id=2124255448 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_26" type="TextureRect" parent="Container" unique_id=256036878 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_26" type="TextureRect" parent="Container" unique_id=1340188002 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_27" type="TextureRect" parent="Container" unique_id=1815615097 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_27" type="TextureRect" parent="Container" unique_id=189108634 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_28" type="TextureRect" parent="Container" unique_id=325090794 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_28" type="TextureRect" parent="Container" unique_id=1260788069 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")
 
-[node name="InventorySlot_29" type="TextureRect" parent="Container" unique_id=1652574189 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_30" type="TextureRect" parent="Container" unique_id=39423306 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_31" type="TextureRect" parent="Container" unique_id=336754501 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_32" type="TextureRect" parent="Container" unique_id=15286761 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_33" type="TextureRect" parent="Container" unique_id=1832005919 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_34" type="TextureRect" parent="Container" unique_id=1659915338 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_35" type="TextureRect" parent="Container" unique_id=257286919 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_36" type="TextureRect" parent="Container" unique_id=545970335 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_37" type="TextureRect" parent="Container" unique_id=1928010933 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_38" type="TextureRect" parent="Container" unique_id=935406986 instance=ExtResource("2_dt15g")]
-layout_mode = 2
-texture = SubResource("AtlasTexture_uup77")
-
-[node name="InventorySlot_39" type="TextureRect" parent="Container" unique_id=185284563 instance=ExtResource("2_dt15g")]
+[node name="InventorySlot_29" type="TextureRect" parent="Container" unique_id=531405671 instance=ExtResource("2_dt15g")]
 layout_mode = 2
 texture = SubResource("AtlasTexture_uup77")

@@ -16,8 +16,12 @@ func _spawn_children() -> void:
 		push_warning("No PackedScene assigned to spawn!")
 		if not Engine.is_editor_hint():
 			return
+	
+	for child in get_children():
+		self.remove_child(child)
+		child.queue_free()
 
-	for i in range(rows * 10):
+	for i in range(rows * self.columns):
 		# 2. Instantiate the packed scene
 		var new_instance = inventory_slot.instantiate()
 		
