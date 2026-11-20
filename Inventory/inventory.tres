@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="Inv" format=3 uid="uid://bx8p8yh72c8c7"]
+
+[ext_resource type="Script" uid="uid://bftuvudskwwbr" path="res://Inventory/inventory_item.gd" id="1_fuq85"]
+[ext_resource type="Script" uid="uid://d8h71u56pou4" path="res://Inventory/inventory.gd" id="2_6jpxb"]
+
+[resource]
+script = ExtResource("2_6jpxb")

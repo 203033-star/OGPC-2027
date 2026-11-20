@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://b2o1jt03lc6y7"]
+
+[ext_resource type="Script" uid="uid://bftuvudskwwbr" path="res://Inventory/inventory_item.gd" id="1_f3sa1"]
+[ext_resource type="Texture2D" uid="uid://ba11s7yud8bsj" path="res://Assets/Atlases/Items/stick.tres" id="2_jneev"]
+
+[resource]
+script = ExtResource("1_f3sa1")
+name = "Stick"
+texture = ExtResource("2_jneev")

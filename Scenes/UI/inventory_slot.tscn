@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dqkw2gwiffg0d"]
 
-[ext_resource type="Texture2D" uid="uid://bdgnu6cq0dsxn" path="res://Assets/Atlases/inventory_slot.tres" id="1_brh76"]
+[ext_resource type="Texture2D" uid="uid://bdgnu6cq0dsxn" path="res://Assets/Atlases/Inventory/inventory_slot.tres" id="1_brh76"]
+[ext_resource type="Script" uid="uid://321xay61lkac" path="res://Scripts/inventory_slot.gd" id="2_nxjtc"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uup77"]
 atlas = ExtResource("1_brh76")
@@ -9,3 +10,13 @@ atlas = ExtResource("1_brh76")
 offset_right = 24.0
 offset_bottom = 24.0
 texture = SubResource("AtlasTexture_uup77")
+script = ExtResource("2_nxjtc")
+
+[node name="ItemDisplay" type="TextureRect" parent="." unique_id=4615646]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
